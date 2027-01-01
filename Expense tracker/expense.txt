@@ -1,0 +1,1 @@
+{'bus', 10.0}{'lamborghini': 999.0}{'Expense': 'lamborghini', 'Amount': 999.0}{'Expense': 'lamborghini', 'Amount': 999.0}{'Expense': 'lamborghini', 'Amount': 999.0}
